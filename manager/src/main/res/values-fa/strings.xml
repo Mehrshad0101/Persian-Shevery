@@ -8,7 +8,7 @@
     <string name="home_status_service_is_running">%1$s در حال اجراست</string>
     <string name="home_status_service_not_running">%1$s در حال اجرا نیست</string>
     <string name="home_status_service_version">نسخه %2$s، %1$s</string>
-    <string name="home_status_service_version_update">نسخه %2$s، %1$s&lt;br/&gt;برای به‌روزرسانی به نسخه %3$s برنامه را راه‌اندازی مجدد نمایید</string>
+    <string name="home_status_service_version_update">نسخه %2$s، %1$s&lt;br/&gt;برای به‌روزرسانی به نسخه %3$s، سرویس را دوباره راه‌اندازی کنید</string>
     <string name="home_status_uptime">مدت فعالیت: %1$s</string>
     <string name="home_adb_title">با اتصال به رایانه شروع کنید</string>
     <string name="home_adb_description">برای دستگاه‌های بدون روت، باید با adb (نیازمند اتصال به رایانه) Shevery را اجرا کنید. این فرایند باید پس از هر بار راه‌اندازی مجدد دستگاه تکرار شود. لطفاً &lt;b&gt;&lt;a href="%1$s"&gt;راهنما را بخوانید&lt;/a&gt;&lt;/b&gt;.</string>
@@ -24,8 +24,8 @@
     <string name="home_wireless_adb_view_guide_button">راهنمای گام‌به‌گام</string>
     <string name="home_local_network_title">دسترسی به شبکه محلی</string>
     <string name="home_local_network_description">اشکال‌زدایی بی‌سیم در این نسخه Android به %1$s نیاز دارد.</string>
-    <string name="home_local_network_granted">%1$s داده شده است.</string>
-    <string name="home_local_network_missing">%1$s داده نشده است.</string>
+    <string name="home_local_network_granted">%1$s اعطا شده است.</string>
+    <string name="home_local_network_missing">%1$s اعطا نشده است.</string>
     <string name="home_local_network_grant">اعطای دسترسی</string>
     <string name="home_local_network_permission_denied">برای اشکال‌زدایی بی‌سیم، دسترسی به شبکه محلی لازم است.</string>
     <string name="dialog_adb_discovery">در حال جستجوی سرویس اشکال‌زدایی بی‌سیم</string>
@@ -56,7 +56,7 @@
     <string name="adb_pairing_tutorial_content_miui">کاربران MIUI ممکن است لازم باشد در تنظیمات سیستم، از بخش اعلان‌ها ‹ پرده اعلان، سبک اعلان را به Android تغییر دهند.</string>
     <string name="adb_pairing_tutorial_content_miui_2">در غیر این صورت ممکن است نتوانید کد جفت‌سازی را از اعلان وارد کنید.</string>
     <string name="adb_pairing_tutorial_content_left_is_clickable">توجه کنید که بخش سمت چپ گزینه «اشکال‌زدایی بی‌سیم» قابل لمس است و با لمس آن صفحه‌ای جدید باز می‌شود. فقط روشن کردن کلید سمت راست کافی نیست.</string>
-    <string name="adb_pairing_tutorial_content_finish">به Shevery بازگردید و Shevery را اجرا کنید.</string>
+    <string name="adb_pairing_tutorial_content_finish">به برنامه Shevery برگردید و سرویس را راه‌اندازی کنید.</string>
     <string name="adb_pairing_tutorial_content_network">Shevery باید به شبکه محلی دسترسی داشته باشد. این دسترسی با مجوز شبکه کنترل می‌شود.</string>
     <string name="adb_pairing_tutorial_content_network_limation_not_foreground">برخی سیستم‌ها (مانند MIUI) هنگامی که برنامه‌ها نمایان نیستند، دسترسی آن‌ها به شبکه را مسدود می‌کنند، حتی اگر برنامه به‌صورت استاندارد از سرویس پیش‌زمینه استفاده کند. در چنین سیستم‌هایی، بهینه‌سازی باتری را برای Shevery غیرفعال کنید.</string>
     <string name="home_root_title">شروع (برای دستگاه‌های روت‌شده)</string>
@@ -69,7 +69,7 @@
         <item quantity="one">%d برنامه مجاز است</item>
         <item quantity="other">%d برنامه مجاز است</item>
     </plurals>
-    <string name="home_app_management_view_authorized_apps">برای مدیریت برنامه های مجاز ضربه بزنید</string>
+    <string name="home_app_management_view_authorized_apps">برای مدیریت برنامه‌های مجاز ضربه بزنید.</string>
     <string name="home_app_management_empty">برنامه‌هایی که Shevery را درخواست یا تعریف کرده‌اند در اینجا نمایش داده می‌شوند.</string>
     <string name="home_learn_more_title">آشنایی با Shevery</string>
     <string name="home_learn_more_description">نحوهٔ توسعه با Shevery را بیاموزید</string>
@@ -88,7 +88,7 @@
     <string name="home_adb_is_limited_description">"سازنده دستگاه شما مجوزهای adb را محدود کرده است و برنامه‌هایی که از Shevery استفاده می‌کنند درست کار نخواهند کرد.\n\nمعمولاً این محدودیت با تنظیم برخی گزینه‌ها در گزینه‌های توسعه‌دهنده برداشته می‌شود. برای جزئیات نحوه انجام آن، راهنما را بخوانید.\n\nممکن است لازم باشد Shevery را دوباره راه‌اندازی کنید تا تغییر اعمال شود."</string>
     <string name="app_management_select_all">انتخاب همه</string>
     <string name="app_management_deselect_all">لغو انتخاب همه</string>
-    <string name="app_management_dialog_adb_is_limited_title">مجوزهای adb محدود شده است</string>
+    <string name="app_management_dialog_adb_is_limited_title">مجوزهای ADB محدود شده‌اند</string>
     <string name="app_management_dialog_adb_is_limited_message">"به احتمال زیاد سازنده دستگاه شما مجوزهای adb را محدود کرده است.&lt;p&gt;ممکن است راه‌حلی برای سیستم شما در &lt;b&gt;&lt;a href="%1$s"&gt;این سند&lt;/a&gt;&lt;/b&gt; وجود داشته باشد."</string>
     <string name="app_management_item_summary_requires_root">* نیازمند اجرای Shevery با دسترسی روت</string>
     <string name="app_management_loading">در حال بارگذاری برنامه‌ها…</string>
@@ -113,7 +113,7 @@
     <string name="app_management_add_app_removed">برنامه از فهرست حذف شد</string>
     <string name="app_management_add_app_access_mode">حالت دسترسی</string>
     <string name="app_management_add_app_grant_runtime">اعطای مجوزهای زمان اجرا</string>
-    <string name="app_management_add_app_grant_runtime_desc">اعطای خودکار مجوزهای خطرناک تعریف‌شده (%1$d)</string>
+    <string name="app_management_add_app_grant_runtime_desc">اعطای خودکار مجوزهای پرخطر تعریف‌شده (%1$d)</string>
     <string name="app_management_add_app_open_details">باز کردن تنظیمات دسترسی پس از افزودن</string>
     <string name="app_management_add_app_added">دسترسی‌های برنامه به‌روزرسانی شد</string>
     <string name="app_detail_privileges_title">دسترسی‌های Shizuku</string>
@@ -121,7 +121,7 @@
     <string name="app_detail_state_allowed">مجاز</string>
     <string name="app_detail_state_denied">ردشده</string>
     <string name="app_detail_session_only">دسترسی فقط برای همین نشست</string>
-    <string name="app_detail_session_only_summary">فقط برای همین نشست اعطا شده است؛ برای دائمی کردن، آن را خاموش کنید</string>
+    <string name="app_detail_session_only_summary">این دسترسی فقط برای همین نشست اعطا شده است؛ برای دائمی شدن آن، این گزینه را خاموش کنید.</string>
     <string name="app_detail_runtime_permissions">مجوزهای زمان اجرا</string>
     <string name="app_detail_runtime_permissions_empty">این برنامه هیچ مجوز زمان اجرایی تعریف نکرده است</string>
     <string name="app_detail_info_title">اطلاعات برنامه</string>
@@ -145,7 +145,7 @@
     <string name="settings_black_night_theme">تم شب مشکی</string>
     <string name="settings_black_night_theme_summary">در صورت فعال بودن حالت شب، از تم مشکی خالص استفاده شود</string>
     <string name="settings_startup">راه‌اندازی</string>
-    <string name="settings_translation_contributors">مشارکت کنندگان ترجمه</string>
+    <string name="settings_translation_contributors">مشارکت‌کنندگان ترجمه</string>
     <string name="settings_translation">در ترجمه شرکت کنید</string>
     <string name="settings_translation_summary">با ما همکاری کنید تا %s را به زبان شما ترجمه کنیم</string>
     <string name="settings_start_on_boot">شروع هنگام روشن شدن از طریق روت</string>
@@ -177,13 +177,13 @@
     <string name="modules_custom_permissions">مجوزهای سفارشی</string>
     <string name="modules_custom_permissions_summary">پیکربندی جداگانه هر مجوز ماژول</string>
     <string name="modules_permission_action">اجرای Action</string>
-    <string name="modules_permission_action_summary">اجازه اجرای دستی action.sh.</string>
+    <string name="modules_permission_action_summary">اجازهٔ اجرای دستی action.sh را می‌دهد.</string>
     <string name="modules_permission_service">اجرای سرویس</string>
-    <string name="modules_permission_service_summary">اجازه service.sh هنگامی که کنش‌های پس‌زمینه نیز فعال هستند.</string>
+    <string name="modules_permission_service_summary">اجازهٔ اجرای service.sh را می‌دهد، مشروط بر اینکه کنش‌های پس‌زمینه نیز فعال باشند.</string>
     <string name="modules_permission_web_bridge">پل شل WebUI</string>
     <string name="modules_permission_web_bridge_summary">window.Shevery را فقط برای WebUI محلی و فقط در صورت خاموش بودن اینترنت WebView در دسترس قرار می‌دهد.</string>
     <string name="modules_permission_web_network">اینترنت WebView</string>
-    <string name="modules_permission_web_network_summary">اجازه ناوبری/دارایی‌های HTTPS. این کار دسترسی به پل شل را برای آن WebView غیرفعال می‌کند.</string>
+    <string name="modules_permission_web_network_summary">اجازهٔ پیمایش در صفحات HTTPS و بارگیری منابع آن‌ها را می‌دهد. با فعال‌سازی این گزینه، پل شل برای همان WebView غیرفعال می‌شود.</string>
     <string name="modules_permission_web_download">WebUI download()</string>
     <string name="modules_permission_web_download_summary">اجازه دانلود فایل‌های HTTPS در پوشه WebUI، به‌جز index.html.</string>
     <string name="modules_background_actions">اجازه کنش‌های پس‌زمینه</string>
@@ -264,7 +264,7 @@
     <string name="service_stop_success">سرویس Shevery متوقف شد.</string>
     <string name="service_stop_still_running">سرویس همچنان در حال اجراست</string>
     <string name="service_stop_failed">توقف Shevery ناموفق بود: %1$s</string>
-    <string name="notification_channel_service_status">وضعیت شروع خدمات</string>
+    <string name="notification_channel_service_status">وضعیت راه‌اندازی سرویس</string>
     <string name="notification_service_starting">سرویس Shevery در حال شروع است…</string>
     <string name="notification_service_start_failed">شروع سرویس Shevery ناموفق بود.</string>
     <string name="notification_service_start_no_root">درخواست مجوز دسترسی ریشه (روت) انجام نشد.</string>
@@ -279,16 +279,16 @@
     <string name="notification_adb_pairing_succeed_text">اکنون می‌توانید سرویس Shevery را شروع کنید.</string>
     <string name="notification_adb_pairing_failed_title">جفت‌سازی ناموفق بود</string>
     <string name="notification_adb_pairing_retry">سعی مجدد</string>
-    <string name="permission_group_label">Shevery</string><string name="permission_group_description">@string/permission_label</string><string name="permission_label">دسترسی به Shevery</string>
+    <string name="permission_group_label" translatable="false">Shevery</string><string name="permission_group_description" translatable="false">@string/permission_label</string><string name="permission_label">دسترسی به Shevery</string>
     <string name="dhizuku_permission_label">دسترسی به امتیازات مالک دستگاه</string>
-    <string name="dhizuku_permission_group_description">@string/dhizuku_permission_label</string><string name="device_admin_description">مدیر دستگاه برای Shevery. برای مدیریت سیاست‌های دستگاه و قابلیت‌های مالکیت لازم است.</string>
+    <string name="dhizuku_permission_group_description" translatable="false">@string/dhizuku_permission_label</string><string name="device_admin_description">مدیر دستگاه برای Shevery. برای مدیریت سیاست‌های دستگاه و قابلیت‌های مالکیت لازم است.</string>
     <string name="permission_description">به برنامه اجازه استفاده از Shevery را بدهید.</string>
     <string name="permission_warning_template">به &lt;b&gt;%1$s&lt;/b&gt; اجازه %2$s داده شود؟</string>
     <string name="grant_dialog_button_allow_always">همیشه اجازه بده</string>
     <string name="grant_dialog_button_allow_once">فقط این بار اجازه بده</string>
     <string name="grant_dialog_button_deny">رد کردن</string>
     <string name="starter">استارتر</string>
-    <string name="starting_root_shell">در حال راه‌اندازی پوستهٔ روت…</string><string name="start_with_root_failed">"شروع سرویس ممکن نیست، زیرا مجوز روت اعطا نشده یا این دستگاه روت نیست."</string>
+    <string name="starting_root_shell" translatable="false">Starting root shell…</string><string name="start_with_root_failed">"شروع سرویس ممکن نیست، زیرا مجوز روت اعطا نشده یا این دستگاه روت نیست."</string>
     <string name="dialog_cannot_open_browser_title">نمی توان مرورگر را راه اندازی کرد</string>
     <string name="toast_copied_to_clipboard">"%s\nدر کلیپ‌بورد کپی شد."</string>
     <string name="toast_copied_to_clipboard_with_text">&lt;b&gt;%s&lt;/b&gt; در کلیپ‌بورد کپی شد.</string>
@@ -406,7 +406,7 @@
     <string name="notification_startup_title">در حال شروع Shevery</string>
     <string name="notification_startup_enabling_wifi">فعال‌سازی اشکال‌زدایی وای‌فای…</string>
     <string name="notification_startup_connecting">اتصال به ADB…</string>
-    <string name="notification_startup_started">شِوِری شروع کرد.</string>
+    <string name="notification_startup_started">Shevery شروع شد.</string>
     <string name="notification_startup_failed">شروع Shevery ناموفق بود.</string>
     <string name="notification_startup_no_port">پورت عیب‌یابی بی‌سیم در عرض ۱۵ ثانیه یافت نشد.</string>
     <string name="notification_startup_no_permission">شروع هنگام روشن شدن ممکن نیست: یک مجوز لازم اعطا نشده است. ابتدا Shevery را باز کنید و مجوز را اعطا کنید.</string>
@@ -495,7 +495,7 @@
     <string name="modules_filter_recently_updated">به‌روزرسانی اخیر</string>
     <string name="modules_filter_newest">جدیدترین</string>
     <string name="modules_filter_oldest">قدیمی‌ترین</string>
-    <string name="modules_catalog_long_non_updating">قدیمی</string><string name="tv_status_active">فعال</string>
+    <string name="modules_catalog_long_non_updating" translatable="false">Outdated</string><string name="tv_status_active">فعال</string>
     <string name="tv_status_disabled">غیرفعال</string>
     <string name="tv_status_trusted">مورد اعتماد</string>
     <string name="wear_catalog_sort_newest">جدیدترین</string>
@@ -582,12 +582,12 @@
     <string name="accessibility_daemon_channel_name">پایدارسازی دسترس‌پذیری</string>
     <string name="accessibility_daemon_notification_title">پایدارسازی دسترس‌پذیری فعال است</string>
     <string name="accessibility_daemon_notification_text">سرویس‌های دسترس‌پذیری سنجاق‌شده در صورت غیرفعال شدن، دوباره فعال می‌شوند</string>
-    <string name="settings_compat_stub">پیش‌نویس لگسی شیزوکو</string>
-    <string name="settings_compat_stub_summary">یک بستهٔ stub (moe.shizuku.privileged.api) نصب می‌کند تا برنامه‌هایی که به‌طور سخت‌گیرانه مدیر قدیمی Shizuku را بررسی می‌کنند همچنان کار کنند. درخواست‌های مجوز و binder به Shevery ارسال می‌شوند.</string>
-    <string name="settings_compat_stub_installed">پیش‌نویس ارثی از طریق %1$s نصب شد</string>
-    <string name="settings_compat_stub_uninstalled">پیش‌نویس ارثی حذف شد</string>
-    <string name="settings_compat_stub_failed">%1$s استاب قدیمی از طریق %2$s ناموفق بود: %3$s</string>
-    <string name="settings_compat_stub_none">هیچ کانالی در دسترس نیست (ابتدا Shevery را شروع کنید)</string>
+    <string name="settings_compat_stub">استاب سازگاری Shizuku (نسخه قدیمی)</string>
+    <string name="settings_compat_stub_summary">یک بستهٔ استاب (moe.shizuku.privileged.api) نصب می‌کند تا برنامه‌هایی که مدیر قدیمی Shizuku را به‌صورت سخت‌گیرانه بررسی می‌کنند، همچنان کار کنند. درخواست‌های مجوز و Binder به Shevery هدایت می‌شوند.</string>
+    <string name="settings_compat_stub_installed">استاب قدیمی از طریق %1$s نصب شد</string>
+    <string name="settings_compat_stub_uninstalled">استاب قدیمی حذف شد</string>
+    <string name="settings_compat_stub_failed">انجام عملیات %1$s برای استاب قدیمی از طریق %2$s ناموفق بود: %3$s</string>
+    <string name="settings_compat_stub_none">هیچ روش نصبی در دسترس نیست (ابتدا Shevery را راه‌اندازی کنید)</string>
     <string name="tcp_prompt_dialog_title">حالت TCP پایدار فعال شود؟</string>
     <string name="tcp_prompt_dialog_message">"Shevery در حال اجراست، اما حالت TCP پایدار در حال حاضر غیرفعال است.\n\nفعال کردن حالت TCP باعث می‌شود Shevery در پس‌زمینه، حتی بدون Wi-Fi، تا زمان راه‌اندازی مجدد دستگاه در حال اجرا بماند و به‌طور خودکار دوباره متصل شود."</string>
     <string name="tcp_prompt_dialog_enable">فعال‌سازی</string>
@@ -633,7 +633,7 @@
     <string name="app_management_make_permanent_desc">در حال حاضر فقط برای این نشست اعطا شده است. برای دائمی کردن ضربه بزنید.</string>
     <string name="app_management_make_permanent_prompt">مجوز دائمی شود؟</string>
     <string name="app_management_onetime_badge">فقط این نشست</string>
-    <string name="app_management_badge_shevery">Shevery</string><string name="app_management_badge_legacy">قدیمی</string><string name="compat_stubs_header_info">استاب‌های سازگاری، بسته‌های پل سبک‌وزنی هستند که سرویس‌های رسمی را شبیه‌سازی می‌کنند. آن‌ها مجوزها، درخواست‌ها و APIها را به Shevery هدایت می‌کنند تا برنامه‌های شخص ثالث بدون نیاز به تغییر کار کنند.</string>
+    <string name="app_management_badge_shevery" translatable="false">Shevery</string><string name="app_management_badge_legacy" translatable="false">Legacy</string><string name="compat_stubs_header_info">استاب‌های سازگاری، بسته‌های پل سبک‌وزنی هستند که سرویس‌های رسمی را شبیه‌سازی می‌کنند. آن‌ها مجوزها، درخواست‌ها و APIها را به Shevery هدایت می‌کنند تا برنامه‌های شخص ثالث بدون نیاز به تغییر کار کنند.</string>
     <string name="device_owner_active">مالک دستگاه فعال است</string>
     <string name="device_owner_active_desc">Shevery دسترسی‌های مالک دستگاه را دارد. می‌تواند ADB را مدیریت کند، حوزه‌ها را به برنامه‌ها تفویض کند و بدون رایانه به‌صورت خودکار اجرا شود.</string>
     <string name="profile_owner_active">مالک نمایه فعال است</string>
@@ -800,7 +800,7 @@
     <string name="about_telegram">تلگرام</string>
     <string name="about_donate">حمایت مالی</string>
     <string name="about_credits">سازندگان</string>
-    <string name="about_credits_description">پروژه‌هایی که این فورک بر پایهٔ آن‌ها ساخته شده است؛ کد و ایده‌هایشان با سپاس استفاده شده‌اند. نویسندگان آن‌ها در توسعهٔ این مخزن مشارکت نداشته‌اند.</string><string name="about_resources">منابع و جامعه کاربری</string>
+    <string name="about_credits_description">این فورک بر پایهٔ پروژه‌های زیر ساخته شده است؛ از کد و ایده‌های آن‌ها با سپاس استفاده شده است. نویسندگان این پروژه‌ها در توسعهٔ این مخزن مشارکت نداشته‌اند.</string><string name="about_resources">منابع و جامعه کاربری</string>
     <string name="about_build_value">ساخت %d</string>
     <string name="about_license_value">مجوز Apache 2.0</string>
     <string name="about_version_value">نسخه %s</string>
@@ -812,7 +812,7 @@
     <string name="home_status_unavailable">جزئیات سرور در دسترس نیست</string>
     <string name="home_service">سرویس سیستم</string>
     <string name="home_granted_count">مجاز: %1$d</string>
-    <string name="home_metric_api">API</string><string name="home_metric_uid">UID</string><string name="home_metric_pid">PID</string><string name="home_server_running">سرور در حال اجراست</string>
+    <string name="home_metric_api" translatable="false">API</string><string name="home_metric_uid" translatable="false">UID</string><string name="home_metric_pid" translatable="false">PID</string><string name="home_server_running">سرور در حال اجراست</string>
     <string name="home_server_stopped">سرور متوقف شد</string>
     <string name="home_server_checking">در حال بررسی سرور</string>
     <string name="home_installed_version">Shevery %1$s</string>
@@ -829,7 +829,6 @@
     <string name="diagnostics_server_pid">PID سرور</string>
     <string name="settings_state_on">روشن</string>
     <string name="settings_state_off">خاموش</string>
-    <string name="about_support_page">صفحهٔ حمایت مالی</string>
     <string name="about_support_title">حمایت از پروژه</string>
     <string name="about_support_message">با انتقال ارز دیجیتال از توسعه پروژه حمایت کنید. برای کپی کردن، روی نشانی بزنید.</string>
     <string name="about_wallet_copied">کپی شد: %1$s</string>
@@ -843,7 +842,7 @@
     <string name="settings_banner_dismissed">بنر به‌روزرسانی بسته شد</string>
     <string name="settings_trust_revoked">اعتماد به ماژول لغو شد</string>
     <string name="settings_contributors_credits">مشارکت‌کنندگان و سازندگان</string>
-    <string name="settings_contributors_summary">افراد و پروژه‌های پشت Shevery</string>
+    <string name="settings_contributors_summary">افراد و پروژه‌هایی که در توسعهٔ Shevery نقش داشته‌اند</string>
     <string name="settings_recommendations">پیشنهادها</string>
     <string name="settings_recommendations_live_summary">برنامه‌های مبتنی بر Shizuku از GitHub. برای بارگیری دوبارهٔ فهرست، روی «تازه‌سازی» بزنید.</string><string name="settings_recommendations_offline_summary">فهرست آفلاین برنامه‌های مبتنی بر Shizuku. برای دریافت فهرست زنده از GitHub، در تنظیمات وارد حساب GitHub شوید. برای تلاش دوباره، روی «تازه‌سازی» بزنید.</string><string name="settings_recommendations_live_status">دریافت زنده از GitHub</string><string name="settings_recommendations_offline_status">آفلاین</string><string name="settings_recommendations_shizuku_apps">برنامه‌هایی که به Shizuku نیاز دارند</string><string name="settings_recommendations_summary">برنامه‌های انتخاب‌شده‌ای که از Shizuku استفاده می‌کنند</string>
     <string name="settings_contributors">مشارکت‌کنندگان</string>
@@ -909,7 +908,7 @@
     <string name="version_changelog_error">بارگیری فهرست تغییرات از GitHub ممکن نشد.</string>
     <string name="version_changelog_retry">تلاش مجدد</string>
     <string name="version_changelog_empty">هنوز فهرست تغییراتی برای این نسخه در دسترس نیست.</string>
-    <string name="version_changelog_commits">کمیت‌های این به‌روزرسانی</string>
+    <string name="version_changelog_commits">کامیت‌های این به‌روزرسانی</string>
     <string name="version_changelog_github">مشاهدهٔ مقایسهٔ کامل در GitHub</string>
     <string name="accessibility_daemon_restored">سرویس‌های سنجاق‌شده بازیابی شدند: %1$d</string>
     <string name="lab_behavior_title">رفتار برنامه</string>
